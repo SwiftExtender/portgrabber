@@ -229,10 +229,10 @@ func grabBanner(target string, timeout time.Duration, verbose bool) string {
 
 	fullresult := ""
 	if res1 != "" {
-		fullresult += "check1:" + res1
+		fullresult += "check1###:" + res1
 	}
 	if res2 != "" {
-		fullresult += "check2:" + res2
+		fullresult += "check2###:" + res2
 	}
 	return fullresult
 
